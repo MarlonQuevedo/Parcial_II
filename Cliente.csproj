@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+	<PropertyGroup>
+		<OutputType>WinExe</OutputType>
+		<TargetFramework>net48</TargetFramework>
+		<UseWindowsForms>true</UseWindowsForms>
+		<RootNamespace>Cliente</RootNamespace>
+		<AssemblyName>Cliente</AssemblyName>
+			<LangVersion>8.0</LangVersion>
+				<Nullable>enable</Nullable>
+	</PropertyGroup>
+
+		<ItemGroup>
+			<PackageReference Include="RepoDb" Version="1.13.1" />
+			<PackageReference Include="Microsoft.Data.SqlClient" Version="6.1.2" />
+			<PackageReference Include="System.Configuration.ConfigurationManager" Version="7.0.0" />
+			<PackageReference Include="RepoDb.SqlServer" Version="1.13.1" />
+		</ItemGroup>
+</Project>
