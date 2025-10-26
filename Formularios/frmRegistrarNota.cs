@@ -75,13 +75,6 @@ namespace Cliente.Formularios
             txtNombre.Focus();
         }
 
-        private void SoloNumeroConDecimal(object? s, KeyPressEventArgs e)
-        {
-            if (!char.IsControl(e.KeyChar) && !char.IsDigit(e.KeyChar) && e.KeyChar != '.') e.Handled = true;
-            var tb = s as TextBox;
-            if (e.KeyChar == '.' && tb!.Text.Contains(".")) e.Handled = true;
-        }
-
         private bool ValidarCampos(out decimal lab, out decimal parc, out decimal asis)
         {
             lab = parc = asis = 0;
